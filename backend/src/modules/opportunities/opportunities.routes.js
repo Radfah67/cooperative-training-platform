@@ -31,7 +31,7 @@ const baseFields = {
   // training site on the map (attendance is accepted only within radiusMeters of it)
   latitude: z.number().min(-90).max(90).nullable().optional(),
   longitude: z.number().min(-180).max(180).nullable().optional(),
-  radiusMeters: z.number().int().min(50).max(5000).optional(),
+  radiusMeters: z.number().int().min(50).max(2000).optional(),
 };
 const bothOrNone = (d) => (d.latitude == null) === (d.longitude == null);
 

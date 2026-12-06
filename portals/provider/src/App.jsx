@@ -361,8 +361,8 @@ export default function App() {
       return;
     }
     const radius = Number(oppForm.radiusMeters);
-    if (!(radius >= 50 && radius <= 5000)) {
-      setFormError('نطاق الحضور يجب أن يكون بين 50 و 5000 متر');
+    if (!(radius >= 50 && radius <= 2000)) {
+      setFormError('نطاق الحضور يجب أن يكون بين 50 و 2000 متر');
       return;
     }
 
@@ -976,7 +976,7 @@ export default function App() {
                 <div className="geo-row" style={{ marginTop: 8 }}>
                   <input dir="ltr" placeholder="خط العرض 17.5656" value={oppForm.latitude} onChange={f('latitude')} />
                   <input dir="ltr" placeholder="خط الطول 44.2289" value={oppForm.longitude} onChange={f('longitude')} />
-                  <input type="number" min="50" max="5000" step="50" value={oppForm.radiusMeters} onChange={f('radiusMeters')} title="نطاق الحضور بالمتر" />
+                  <input type="number" min="50" max="2000" step="50" value={oppForm.radiusMeters} onChange={f('radiusMeters')} title="نطاق الحضور بالمتر" />
                   <span className="muted">متر</span>
                 </div>
                 {(oppForm.latitude === '' || oppForm.longitude === '') && (
