@@ -3,6 +3,10 @@
 
 **Project 45 – Applied Projects Committee, Najran University (Applied College – Computer Department)**
 
+![Cooperative Training Management Platform](docs/cover.png)
+
+📄 [Final report (PDF)](docs/Final-Report.pdf) · 🎤 [Discussion presentation (PDF)](docs/Discussion-Presentation.pdf) · 🎬 [Demo video](docs/Demo-Video.mp4)
+
 <div dir="rtl">
 
 منصة ويب تربط **الطالب** و**المشرف الأكاديمي** و**جهة التدريب** في مكان واحد، ويديرها **مسؤول النظام**:
@@ -12,6 +16,16 @@
 **التقنيات:** React + Tailwind CSS للواجهات، Node.js + Express.js للخادم، PostgreSQL لقاعدة البيانات (عبر Prisma).
 
 </div>
+
+
+## My role — Radfah Al-Saiari
+
+I was the **backend developer and repository maintainer** of this project:
+
+- Designed the PostgreSQL database with Prisma (20 models) and built the REST API with Node.js and Express:
+  authentication with JWT, role-based access, file uploads, notifications, audit log and impact indicators.
+- Wrote the **223 automated checks** in four test suites and the OpenAPI documentation.
+- Merged the team's five React portals into this single repository, keeping the history of each part.
 
 ---
 
@@ -140,6 +154,10 @@ npm run test:tasks      # training tasks and documented activities
 
 ## Team
 
-Developed by the Project 45 team. The history of each part is kept in this repository
-(original repositories: backend – riva67, main portal and student-portal design – Ghadah000 / shaima-08,
-provider portal – Shahad1-445, supervisor-portal design – ssrrs0283-dev).
+Developed by the Project 45 team, supervised by **Dr. Enshirah Alharthi**:
+Radfah Hassan Alsaiari, Ghada Mabkhoot Alkurbi, Joud Ahmed Ali Al.Barqi, Nada Mabrouk Al-Saiari,
+Sabrh Mabark Albriki, Shahad Mnsi Alkurbi, Shaima Taya Nahaat and Ehsan Salem Almenhali.
+
+The history of each part is kept in this repository (original repositories: backend – Radfah67,
+main portal and student-portal design – Ghadah000 / shaima-08, provider portal – Shahad1-445,
+supervisor-portal design – ssrrs0283-dev).
