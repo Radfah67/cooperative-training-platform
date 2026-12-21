@@ -161,3 +161,7 @@ Sabrh Mabark Albriki, Shahad Mnsi Alkurbi, Shaima Taya Nahaat and Ehsan Salem Al
 The history of each part is kept in this repository (original repositories: backend – Radfah67,
 main portal and student-portal design – Ghadah000 / shaima-08, provider portal – Shahad1-445,
 supervisor-portal design – ssrrs0283-dev).
+
+## License
+
+© All rights reserved. This work is shared for viewing only — it may not be copied, modified or reused without written permission. See [LICENSE](LICENSE).
